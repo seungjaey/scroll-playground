@@ -262,6 +262,7 @@ const useSearch = (keyword: string) => {
         toArray,
       );
     },
+    staleTime: 1000 * 60 * 10,
   });
 };
 

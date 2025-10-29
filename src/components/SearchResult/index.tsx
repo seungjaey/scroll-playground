@@ -1,5 +1,6 @@
 import { LazyImage } from '@thefarmersfront/lazy-image';
 import { useSearch } from '../../hooks/useSearch';
+import { useEffect } from 'react';
 
 type Props = {
   keyword: string;
@@ -7,6 +8,7 @@ type Props = {
 
 const SearchResult = ({ keyword }: Props) => {
   const { data, status, fetchStatus } = useSearch(keyword);
+
   return (
     <ul className="relative">
       <li className="fixed top-0 right-10 flex flex-col gap-4 bg-white p-4">
